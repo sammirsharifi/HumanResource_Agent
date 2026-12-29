@@ -1,0 +1,18 @@
+AI Engineer
+
+The team builds and operates machine-learning features used by customer-facing products.
+
+Responsibilities:
+- Develop and evaluate machine-learning models with Python and PyTorch.
+- Build reliable inference services and measure latency, throughput, and failure modes.
+- Collaborate with research, product, and infrastructure teammates.
+- Improve testing, monitoring, and deployment practices for ML systems.
+
+Required:
+- Practical Python experience.
+- Understanding of model evaluation and production risks.
+- Clear written and verbal communication.
+
+Preferred:
+- Experience with Kubernetes, feature stores, or model monitoring.
+- Experience operating machine-learning systems in production.

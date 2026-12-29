@@ -1,0 +1,17 @@
+Alex Morgan
+AI Engineer candidate
+
+Education: MSc in Computer Science, 2023.
+
+Experience: Built a Python service that serves image-classification models with FastAPI. Added
+unit tests and Docker packaging. Reduced median inference latency by 22 percent by batching
+requests and profiling CPU-bound preprocessing.
+
+Projects: Fine-tuned a small vision model on an open dataset. The project was a prototype and was
+not deployed to production. Used PostgreSQL for experiment metadata and GitHub Actions for basic
+continuous integration.
+
+Collaboration: Worked with two researchers and a product designer. Wrote experiment notes and
+presented a model limitation review to the team.
+
+Skills listed: Python, PyTorch, FastAPI, Docker, PostgreSQL, GitHub Actions, model evaluation.
